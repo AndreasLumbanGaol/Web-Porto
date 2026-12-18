@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andreas Lumban Gaol — Portfolio &amp; Connected Web Hub</title>
+  <meta
+    name="description"
+    content="Portfolio of Andreas Lumban Gaol — Information Systems student, Teaching Assistant, and Web Project Hub connecting live web apps like My 2D Game Web."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles/main.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand" aria-label="Andreas Lumban Gaol Home">
+        <span class="brand-mark">AL</span>
+        <span class="brand-text">
+          <strong>Andreas L. Gaol</strong>
+          <small>Portfolio Hub</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Web Hub</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          id="themeToggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="https://my2dgame-web.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-sm btn-accent topbar-cta"
+        >
+          <span>Play 2D Game</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M7 17 17 7M7 7h10v10"></path>
+          </svg>
+        </a>
+
+        <button
+          id="mobileMenuBtn"
+          class="icon-btn mobile-only"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileNav" class="mobile-nav" hidden>
+      <a href="#projects">Web Hub</a>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top" class="container main-shell">
+    <!-- BENTO SECTION 1: HERO & OVERVIEW -->
+    <section class="bento-grid hero-bento" aria-label="Introduction">
+      <!-- Main Identity Card -->
+      <article class="bento-card span-8 hero-card">
+        <div class="hero-top">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Open to Internships &amp; Web Collaborations</span>
+          </div>
+          <span class="mono-tag">Bandung, Indonesia</span>
+        </div>
+
+        <div class="hero-body">
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Andreas Lumban Gaol</span>.
+          </h1>
+          <p class="hero-subtitle">
+            Information Systems student, Database &amp; OOP Teaching Assistant, and builder of connected web experiences—bringing together analytical system modeling, clean code, and campus leadership.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore Connected Webs</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14m-7-7 7 7-7 7"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn btn-secondary" data-preview-id="my2dgame-web">
+            <span>Preview 2D Game</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+          </button>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </article>
+
+      <!-- Profile / Stats Stack -->
+      <aside class="bento-card span-4 profile-card">
+        <div class="profile-header">
+          <div class="avatar-badge" aria-hidden="true">
+            <span>AL</span>
+          </div>
+          <div>
+            <p class="card-kicker">Academic Profile</p>
+            <h2 class="profile-name">Universitas Kristen Maranatha</h2>
+            <p class="profile-sub">B.S. Information Systems · 2024–2028</p>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-value">3.93</span>
+            <span class="stat-label">GPA / 4.00</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">2x</span>
+            <span class="stat-label">Teaching Asst.</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-value">6+</span>
+            <span class="stat-label">Leadership Roles</span>
+          </div>
+          <div class="stat-box stat-highlight">
+            <span class="stat-value" id="connectedCount">1</span>
+            <span class="stat-label">Live Web Linked</span>
+          </div>
+        </div>
+
+        <div class="quick-links-row">
+          <a
+            href="https://github.com/AndreasLumbanGaol"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chip-link"
+          >
+            GitHub ↗
+          </a>
+          <a
+            href="https://www.linkedin.com/in/andreas-lumban-gaol-73747132a"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="chip-link"
+          >
+            LinkedIn ↗
+          </a>
+          <button type="button" id="copyEmailHero" class="chip-link chip-btn">
+            Copy Email
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <!-- BENTO SECTION 2: CONNECTED WEB ECOSYSTEM HUB -->
+    <section id="projects" class="section-block" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Connected Web Ecosystem</span>
+          <h2 id="projects-heading" class="section-title">
+            Websites &amp; Interactive Projects
+          </h2>
+          <p class="section-desc">
+            A central launcher connecting my external web deployments. Click <strong>Interactive Preview</strong> to test a site right here, or launch it directly in a new tab.
+          </p>
+        </div>
+
+        <div class="hub-badge">
+          <span class="status-dot-live"></span>
+          <span>Modular Registry: <code>data/ecosystem.js</code></span>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="bento-grid projects-bento">
+        <!-- Populated dynamically from data/ecosystem.js -->
+      </div>
+    </section>
+
+    <!-- BENTO SECTION 3: ABOUT & CORE FOCUS AREAS -->
+    <section id="about" class="section-block" aria-labelledby="about-heading">
+      <div class="bento-grid about-bento">
+        <article class="bento-card span-5 about-summary-card">
+          <span class="section-eyebrow">About Me</span>
+          <h2 id="about-heading" class="card-title-lg">
+            Where Systems Thinking Meets Practical Execution
+          </h2>
+          <p class="body-copy">
+            I am an Information Systems undergraduate at Universitas Kristen Maranatha with a 3.93/4.00 GPA. Beyond coursework, I mentor peers as a Teaching Assistant in <strong>Database Administration</strong> and <strong>Object-Oriented Programming (Java)</strong>.
+          </p>
+          <p class="body-copy">
+            Outside the lab, I serve as Secretary of HMSI Maranatha and have led major campus &amp; developer community events—including <strong>Google Developer Groups Bandung 2025</strong> (Liaison Officer), <strong>SI SPORT</strong> (Chief Executive), and <strong>ACAD-CSIRT Summit</strong>.
+          </p>
+        </article>
+
+        <div id="focusGrid" class="span-7 focus-stack">
+          <!-- Populated dynamically from data/ecosystem.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO SECTION 4: EXPERIENCE & SKILLS -->
+    <section id="experience" class="section-block" aria-labelledby="exp-heading">
+      <div class="bento-grid exp-skills-bento">
+        <!-- Experience & Organizations Card -->
+        <article class="bento-card span-7 experience-card">
+          <div class="card-head-row">
+            <div>
+              <span class="section-eyebrow">Journey</span>
+              <h2 id="exp-heading" class="card-title-lg">Experience &amp; Leadership</h2>
+            </div>
+
+            <div class="tab-group" role="tablist" aria-label="Experience categories">
+              <button class="tab-btn active" role="tab" aria-selected="true" data-exp-tab="work">
+                Work
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-exp-tab="organization">
+                Organizations
+              </button>
+              <button class="tab-btn" role="tab" aria-selected="false" data-exp-tab="education">
+                Education
+              </button>
+            </div>
+          </div>
+
+          <div id="experienceList" class="timeline-list">
+            <!-- Populated dynamically -->
+          </div>
+        </article>
+
+        <!-- Skills Matrix Card -->
+        <article id="skills" class="bento-card span-5 skills-card">
+          <div class="card-head-row stacked">
+            <div>
+              <span class="section-eyebrow">Capabilities</span>
+              <h2 class="card-title-lg">Skills &amp; Tooling</h2>
+            </div>
+
+            <div class="filter-pills" role="group" aria-label="Filter skills">
+              <button class="pill-btn active" data-skill-filter="all">All</button>
+              <button class="pill-btn" data-skill-filter="tech">Tech &amp; Modeling</button>
+              <button class="pill-btn" data-skill-filter="tools">Tools</button>
+              <button class="pill-btn" data-skill-filter="soft">Soft Skills</button>
+            </div>
+          </div>
+
+          <div id="skillsCloud" class="skills-cloud">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="skills-footer-note">
+            <span class="mono-tag">Core Stack</span>
+            <p>Java · Python · SQL · HTML/CSS · BPMN · UML · ERD</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- BENTO SECTION 5: CONTACT -->
+    <section id="contact" class="section-block" aria-labelledby="contact-heading">
+      <div class="bento-grid contact-bento">
+        <aside class="bento-card span-12 contact-links-card">
+          <div class="card-head-row">
+            <div>
+              <span class="section-eyebrow">Direct Channels</span>
+              <h2 id="contact-heading" class="card-title-lg" style="margin-bottom: 0;">Contact &amp; Links</h2>
+            </div>
+            <button type="button" id="copyEmailBtn" class="btn btn-sm btn-secondary">
+              <span>Copy andreaslumb17@gmail.com</span>
+            </button>
+          </div>
+          <div class="channel-list channel-grid">
+            <a href="mailto:andreaslumb17@gmail.com" class="channel-item">
+              <span class="channel-label">Email</span>
+              <span class="channel-value">andreaslumb17@gmail.com</span>
+            </a>
+            <a
+              href="https://wa.me/6282120486327"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item"
+            >
+              <span class="channel-label">WhatsApp</span>
+              <span class="channel-value">+62 821-2048-6327 ↗</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/andreas-lumban-gaol-73747132a"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item"
+            >
+              <span class="channel-label">LinkedIn</span>
+              <span class="channel-value">andreas-lumban-gaol ↗</span>
+            </a>
+            <a
+              href="https://github.com/AndreasLumbanGaol"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item"
+            >
+              <span class="channel-label">GitHub</span>
+              <span class="channel-value">@AndreasLumbanGaol ↗</span>
+            </a>
+            <a
+              href="https://my2dgame-web.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="channel-item channel-highlight"
+            >
+              <span class="channel-label">Connected App</span>
+              <span class="channel-value">my2dgame-web.vercel.app ↗</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="yearNow"></span> Andreas Lumban Gaol. Built as a modular portfolio &amp; web launcher.</p>
+      <p class="footer-note">Bandung, Indonesia · Information Systems</p>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE MODAL PREVIEW FOR CONNECTED WEBSITES -->
+  <div
+    id="previewModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="status-pill compact">
+            <span class="pulse-dot"></span>
+            <span id="modalStatus">Live</span>
+          </span>
+          <div>
+            <h3 id="modalTitle" class="modal-title">Project Preview</h3>
+            <p id="modalUrlText" class="modal-url-text">https://my2dgame-web.vercel.app/</p>
+          </div>
+        </div>
+
+        <div class="modal-controls">
+          <div class="viewport-switch" role="group" aria-label="Preview viewport size">
+            <button type="button" class="vp-btn active" data-viewport="desktop" title="Desktop View">
+              Desktop
+            </button>
+            <button type="button" class="vp-btn" data-viewport="mobile" title="Mobile View">
+              Mobile
+            </button>
+          </div>
+          <button type="button" id="reloadPreviewBtn" class="icon-btn" title="Reload preview" aria-label="Reload preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36"></path>
+              <polyline points="21 3 21 9 15 9"></polyline>
+            </svg>
+          </button>
+          <a
+            id="modalOpenExternal"
+            href="https://my2dgame-web.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-sm btn-accent"
+          >
+            <span>Open Live Site ↗</span>
+          </a>
+          <button type="button" id="closeModalBtn" class="icon-btn" aria-label="Close preview modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-preview-pane">
+          <div class="browser-chrome">
+            <div class="browser-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-address" id="browserAddressBar">https://my2dgame-web.vercel.app/</div>
+          </div>
+
+          <div id="iframeStage" class="iframe-stage viewport-desktop">
+            <div id="iframeLoading" class="iframe-overlay">
+              <div class="spinner"></div>
+              <p>Loading live preview from <span id="loadingDomain">my2dgame-web.vercel.app</span>...</p>
+            </div>
+            <iframe
+              id="previewIframe"
+              title="Live Website Preview"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allow="fullscreen; autoplay; gamepad"
+            ></iframe>
+          </div>
+
+          <p class="preview-hint">
+            Tip: Click inside the preview frame to interact, or use <strong>Open Live Site ↗</strong> for full-screen gameplay. If an external host restricts embedding, the direct link above always works.
+          </p>
+        </div>
+
+        <aside class="modal-info-pane">
+          <span class="section-eyebrow" id="modalCategory">Interactive Web App</span>
+          <h4 id="modalSubtitle" class="modal-info-heading">Browser-Based 2D Game</h4>
+          <p id="modalSummary" class="body-copy"></p>
+
+          <div class="modal-section">
+            <h5>Highlights</h5>
+            <ul id="modalHighlights" class="modal-list"></ul>
+          </div>
+
+          <div class="modal-section">
+            <h5>Stack &amp; Tags</h5>
+            <div id="modalTags" class="tag-row"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./data/ecosystem.js"></script>
+  <script src="./scripts/app.js"></script>
+</body>
+</html>

@@ -13,6 +13,39 @@ const ICON_SVG = {
   diagram: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="6" height="6" rx="1"></rect><rect x="15" y="3" width="6" height="6" rx="1"></rect><rect x="9" y="15" width="6" height="6" rx="1"></rect><path d="M6 9v3a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V9M12 14v1"></path></svg>`
 };
 
+const VISUAL_STAGE_SVG = {
+  game: `<svg class="game-stage-svg" viewBox="0 0 280 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="8" y="8" width="264" height="144" rx="14" fill="#0B1220" stroke="rgba(16,185,129,0.45)" stroke-width="1.5"/>
+    <rect x="22" y="120" width="90" height="10" rx="5" fill="#10B981" fill-opacity="0.85"/>
+    <rect x="148" y="96" width="84" height="10" rx="5" fill="#06B6D4" fill-opacity="0.85"/>
+    <rect x="52" y="84" width="24" height="24" rx="6" fill="#34D399"/>
+    <circle cx="60" cy="93" r="2.2" fill="#06281E"/>
+    <circle cx="68" cy="93" r="2.2" fill="#06281E"/>
+    <circle cx="190" cy="74" r="10" fill="#FBBF24"/>
+    <path d="M190 67v14M183 74h14" stroke="#78350F" stroke-width="2" stroke-linecap="round"/>
+    <rect x="22" y="22" width="68" height="14" rx="7" fill="rgba(148,163,184,0.16)"/>
+    <circle cx="32" cy="29" r="3" fill="#10B981"/>
+    <rect x="40" y="27" width="38" height="4" rx="2" fill="#CBD5E1"/>
+  </svg>`,
+  portfolio: `<svg class="game-stage-svg" viewBox="0 0 280 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="8" y="8" width="264" height="144" rx="14" fill="#0B1220" stroke="rgba(6,182,212,0.45)" stroke-width="1.5"/>
+    <rect x="22" y="22" width="236" height="16" rx="6" fill="rgba(148,163,184,0.12)"/>
+    <circle cx="33" cy="30" r="3.5" fill="#06B6D4"/>
+    <rect x="44" y="28" width="46" height="4" rx="2" fill="#CBD5E1"/>
+    <rect x="198" y="27" width="48" height="6" rx="3" fill="rgba(16,185,129,0.55)"/>
+    <rect x="22" y="48" width="144" height="54" rx="10" fill="rgba(6,182,212,0.14)" stroke="rgba(6,182,212,0.35)"/>
+    <rect x="34" y="60" width="84" height="8" rx="4" fill="#E2E8F0"/>
+    <rect x="34" y="74" width="114" height="5" rx="2.5" fill="#94A3B8"/>
+    <rect x="34" y="84" width="90" height="5" rx="2.5" fill="#64748B"/>
+    <rect x="176" y="48" width="82" height="54" rx="10" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.35)"/>
+    <circle cx="217" cy="68" r="10" fill="#10B981" fill-opacity="0.85"/>
+    <rect x="194" y="84" width="46" height="5" rx="2.5" fill="#CBD5E1"/>
+    <rect x="22" y="112" width="72" height="28" rx="8" fill="rgba(148,163,184,0.12)"/>
+    <rect x="104" y="112" width="72" height="28" rx="8" fill="rgba(148,163,184,0.12)"/>
+    <rect x="186" y="112" width="72" height="28" rx="8" fill="rgba(148,163,184,0.12)"/>
+  </svg>`
+};
+
 function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
@@ -104,19 +137,7 @@ function renderProjects() {
               <span>${escapeHtml(project.domain)}</span>
             </div>
             <div class="visual-canvas-stage">
-              <svg class="game-stage-svg" viewBox="0 0 280 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <rect x="8" y="8" width="264" height="144" rx="14" fill="#0B1220" stroke="rgba(16,185,129,0.45)" stroke-width="1.5"/>
-                <rect x="22" y="120" width="90" height="10" rx="5" fill="#10B981" fill-opacity="0.85"/>
-                <rect x="148" y="96" width="84" height="10" rx="5" fill="#06B6D4" fill-opacity="0.85"/>
-                <rect x="52" y="84" width="24" height="24" rx="6" fill="#34D399"/>
-                <circle cx="60" cy="93" r="2.2" fill="#06281E"/>
-                <circle cx="68" cy="93" r="2.2" fill="#06281E"/>
-                <circle cx="190" cy="74" r="10" fill="#FBBF24"/>
-                <path d="M190 67v14M183 74h14" stroke="#78350F" stroke-width="2" stroke-linecap="round"/>
-                <rect x="22" y="22" width="68" height="14" rx="7" fill="rgba(148,163,184,0.16)"/>
-                <circle cx="32" cy="29" r="3" fill="#10B981"/>
-                <rect x="40" y="27" width="38" height="4" rx="2" fill="#CBD5E1"/>
-              </svg>
+              ${VISUAL_STAGE_SVG[project.visualType] || VISUAL_STAGE_SVG.portfolio}
               <span class="visual-cta-pill">Click to Launch Live Preview</span>
             </div>
           </div>
@@ -160,7 +181,7 @@ function renderProjects() {
   }).join("");
 
   const hubExtensionCard = `
-    <aside class="bento-card span-5 hub-slot-card">
+    <aside class="bento-card span-12 hub-slot-card hub-slot-wide">
       <div>
         <span class="section-eyebrow">Expandable Hub</span>
         <h3>Connect Your Next Web App</h3>

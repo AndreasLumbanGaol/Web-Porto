@@ -39,6 +39,7 @@ const CONNECTED_WEBSITES = [
     categoryLabel: "Interactive Web App",
     status: "Live",
     featured: true,
+    visualType: "game",
     embeddable: true,
     accent: "emerald",
     summary:
@@ -59,7 +60,8 @@ const CONNECTED_WEBSITES = [
     category: "web-portfolio",
     categoryLabel: "Web Portfolio",
     status: "Live",
-    featured: false,
+    featured: true,
+    visualType: "portfolio",
     embeddable: true,
     accent: "cyan",
     summary:

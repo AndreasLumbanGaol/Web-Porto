@@ -49,6 +49,27 @@ const CONNECTED_WEBSITES = [
       "Connected to the portfolio via live interactive modal preview & direct launch"
     ],
     tags: ["2D Game", "Web App", "HTML/CSS/JS", "Vercel"]
+  },
+  {
+    id: "web-porto-dun-five",
+    title: "Web Porto",
+    subtitle: "Personal Portfolio Deployment",
+    url: "https://web-porto-dun-five.vercel.app/",
+    domain: "web-porto-dun-five.vercel.app",
+    category: "web-portfolio",
+    categoryLabel: "Web Portfolio",
+    status: "Live",
+    featured: false,
+    embeddable: true,
+    accent: "cyan",
+    summary:
+      "A live personal portfolio web deployment hosted on Vercel. Integrated into this hub so visitors can preview the interface directly inside the modal or open the live site in a new tab.",
+    highlights: [
+      "Live web deployment hosted on Vercel",
+      "Accessible via interactive desktop/mobile preview modal",
+      "Direct external link integration from the central Web Hub"
+    ],
+    tags: ["Portfolio", "Web App", "Vercel"]
   }
   // To connect another website later, copy the template below and fill in your URL:
   // {

@@ -45,7 +45,7 @@ function renderProjects() {
 
   const projectCards = CONNECTED_WEBSITES.map((project, index) => {
     const isFeatured = project.featured || index === 0;
-    const spanClass = isFeatured ? "span-8" : "span-6";
+    const spanClass = isFeatured ? "span-12" : "span-7";
     const tagsHtml = project.tags
       .map((tag) => `<span class="tag-chip">${escapeHtml(tag)}</span>`)
       .join("");
@@ -126,38 +126,41 @@ function renderProjects() {
 
     return `
       <article class="bento-card ${spanClass} project-card">
-        <div>
-          <div class="project-meta-top">
-            <span class="status-pill compact">
-              <span class="pulse-dot"></span>
-              <span>${escapeHtml(project.status)}</span>
-            </span>
-            <span class="mono-tag">${escapeHtml(project.categoryLabel)}</span>
+        <div class="project-content">
+          <div>
+            <div class="project-meta-top">
+              <span class="status-pill compact">
+                <span class="pulse-dot"></span>
+                <span>${escapeHtml(project.status)}</span>
+              </span>
+              <span class="mono-tag">${escapeHtml(project.categoryLabel)}</span>
+            </div>
+            <h3 class="project-title" style="margin-top: 12px;">${escapeHtml(project.title)}</h3>
+            <p class="project-subtitle">${escapeHtml(project.subtitle)}</p>
           </div>
-          <h3 class="project-title" style="margin-top: 12px;">${escapeHtml(project.title)}</h3>
-          <p class="project-subtitle">${escapeHtml(project.subtitle)}</p>
-        </div>
-        <p class="project-summary">${escapeHtml(project.summary)}</p>
-        <div class="tag-row">${tagsHtml}</div>
-        <div class="project-actions">
-          <button type="button" class="btn btn-primary btn-sm" data-preview-id="${escapeHtml(project.id)}">
-            <span>Preview</span>
-          </button>
-          <a
-            href="${escapeHtml(project.url)}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-secondary btn-sm"
-          >
-            <span>Visit ↗</span>
-          </a>
+          <p class="project-summary">${escapeHtml(project.summary)}</p>
+          <ul class="project-highlights">${highlightsHtml}</ul>
+          <div class="tag-row">${tagsHtml}</div>
+          <div class="project-actions">
+            <button type="button" class="btn btn-primary btn-sm" data-preview-id="${escapeHtml(project.id)}">
+              <span>Interactive Preview</span>
+            </button>
+            <a
+              href="${escapeHtml(project.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm"
+            >
+              <span>Open ${escapeHtml(project.domain)} ↗</span>
+            </a>
+          </div>
         </div>
       </article>
     `;
   }).join("");
 
   const hubExtensionCard = `
-    <aside class="bento-card span-4 hub-slot-card">
+    <aside class="bento-card span-5 hub-slot-card">
       <div>
         <span class="section-eyebrow">Expandable Hub</span>
         <h3>Connect Your Next Web App</h3>

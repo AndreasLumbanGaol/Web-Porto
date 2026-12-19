@@ -43,13 +43,13 @@ const CONNECTED_WEBSITES = [
     embeddable: true,
     accent: "cyan",
     summary:
-      "A web-based cinema project deployed online. Open the live application to explore the project.",
+      "A web-based cinema ticket booking project. Open the live application to explore Tixly.",
     highlights: [
+      "Cinema ticket booking web application",
       "Live website deployment",
-      "Accessible directly from the portfolio",
-      "Developed as a web application project"
+      "Accessible directly from the portfolio"
     ],
-    tags: ["Cinema", "Web App", "PHP", "MySQL"]
+    tags: ["Cinema", "Ticket Booking", "PHP", "MySQL"]
   },
   {
     id: "my2dgame-web",
@@ -71,7 +71,7 @@ const CONNECTED_WEBSITES = [
       "Hosted on Vercel",
       "Direct access from the portfolio"
     ],
-    tags: ["2D Game", "Web App", "JavaScript", "Vercel"]
+    tags: ["2D Game", "JavaScript", "Vercel"]
   }
 ];
 

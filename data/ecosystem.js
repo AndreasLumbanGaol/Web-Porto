@@ -30,66 +30,49 @@ const PROFILE = {
 
 const CONNECTED_WEBSITES = [
   {
-    id: "my2dgame-web",
-    title: "My 2D Game Web",
-    subtitle: "Interactive Browser-Based 2D Game",
-    url: "https://my2dgame-web.vercel.app/",
-    domain: "my2dgame-web.vercel.app",
-    category: "web-game",
-    categoryLabel: "Interactive Web App",
-    status: "Live",
-    featured: true,
-    visualType: "game",
-    embeddable: true,
-    accent: "emerald",
-    summary:
-      "A deployed 2D web game hosted on Vercel. Built for instant browser play with responsive controls and interactive canvas rendering—launch it directly or preview it right inside this portfolio.",
-    highlights: [
-      "Instant browser-based 2D gameplay with zero installation required",
-      "Hosted and continuously deployed via Vercel edge network",
-      "Connected to the portfolio via live interactive modal preview & direct launch"
-    ],
-    tags: ["2D Game", "Web App", "HTML/CSS/JS", "Vercel"]
-  },
-  {
-    id: "web-porto-dun-five",
-    title: "Web Porto",
-    subtitle: "Personal Portfolio Deployment",
-    url: "https://web-porto-dun-five.vercel.app/",
-    domain: "web-porto-dun-five.vercel.app",
-    category: "web-portfolio",
-    categoryLabel: "Web Portfolio",
+    id: "tixly-cinema",
+    title: "Tixly Cinema",
+    subtitle: "Cinema Ticket Booking Web Application",
+    url: "https://tixly.site.je/",
+    domain: "tixly.site.je",
+    category: "web-app",
+    categoryLabel: "Web Application",
     status: "Live",
     featured: true,
     visualType: "portfolio",
     embeddable: true,
     accent: "cyan",
     summary:
-      "A live personal portfolio web deployment hosted on Vercel. Integrated into this hub so visitors can preview the interface directly inside the modal or open the live site in a new tab.",
+      "A web-based cinema project deployed online. Open the live application to explore the project.",
     highlights: [
-      "Live web deployment hosted on Vercel",
-      "Accessible via interactive desktop/mobile preview modal",
-      "Direct external link integration from the central Web Hub"
+      "Live website deployment",
+      "Accessible directly from the portfolio",
+      "Developed as a web application project"
     ],
-    tags: ["Portfolio", "Web App", "Vercel"]
+    tags: ["Cinema", "Web App", "PHP", "MySQL"]
+  },
+  {
+    id: "my2dgame-web",
+    title: "My 2D Game",
+    subtitle: "Interactive Browser-Based 2D Game",
+    url: "https://my2dgame-web.vercel.app/",
+    domain: "my2dgame-web.vercel.app",
+    category: "web-game",
+    categoryLabel: "Interactive Web Game",
+    status: "Live",
+    featured: false,
+    visualType: "game",
+    embeddable: true,
+    accent: "emerald",
+    summary:
+      "A browser-based 2D game hosted on Vercel. Open the live game directly from the portfolio.",
+    highlights: [
+      "Browser-based 2D gameplay",
+      "Hosted on Vercel",
+      "Direct access from the portfolio"
+    ],
+    tags: ["2D Game", "Web App", "JavaScript", "Vercel"]
   }
-  // To connect another website later, copy the template below and fill in your URL:
-  // {
-  //   id: "my-next-web",
-  //   title: "Project Title",
-  //   subtitle: "Short tagline",
-  //   url: "https://your-project.vercel.app/",
-  //   domain: "your-project.vercel.app",
-  //   category: "web-app",
-  //   categoryLabel: "Web Application",
-  //   status: "Live",
-  //   featured: false,
-  //   embeddable: true,
-  //   accent: "cyan",
-  //   summary: "Brief description of what the web app does.",
-  //   highlights: ["Key feature 1", "Key feature 2"],
-  //   tags: ["HTML", "CSS", "JavaScript"]
-  // }
 ];
 
 const CORE_FOCUS_AREAS = [

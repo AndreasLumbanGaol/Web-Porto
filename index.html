@@ -1,54 +1,70 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andreas Lumban Gaol — Portfolio &amp; Connected Web Hub</title>
+  <title>Andreas Lumban Gaol — Portfolio</title>
   <meta
     name="description"
-    content="Portfolio of Andreas Lumban Gaol — Information Systems student, Teaching Assistant, and Web Project Hub connecting live web apps like Tixly Cinema and My 2D Game."
+    content="Portfolio of Andreas Lumban Gaol — Information Systems student, Teaching Assistant, and creator of My 2D Game Web and Tixly."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="./styles/main.css" />
 </head>
 <body>
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
-    <div class="ambient-grid"></div>
-  </div>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Top Navigation Bar -->
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#top" class="brand" aria-label="Andreas Lumban Gaol Home">
-        <span class="brand-mark">AL</span>
+        <img
+          src="./assets/profile.jpg"
+          alt="Andreas Lumban Gaol"
+          class="brand-avatar"
+        />
         <span class="brand-text">
           <strong>Andreas L. Gaol</strong>
-          <small>Portfolio Hub</small>
+          <small>Information Systems</small>
         </span>
       </a>
 
       <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#projects">Web Hub</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects" data-nav-section="projects">Projects</a>
+        <a href="#about" data-nav-section="about">About</a>
+        <a href="#experience" data-nav-section="experience">Experience</a>
+        <a href="#skills" data-nav-section="skills">Skills</a>
+        <a href="#contact" data-nav-section="contact">Contact</a>
       </nav>
 
       <div class="topbar-actions">
+        <button
+          id="openCommandBtn"
+          class="cmd-trigger-btn"
+          type="button"
+          aria-label="Quick search"
+          title="Quick Jump (Ctrl+K)"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-trigger-text">Search</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
         <button
           id="themeToggle"
           class="icon-btn"
           type="button"
           aria-label="Toggle color theme"
-          title="Switch theme"
+          title="Switch light / dark pastel"
         >
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="4"></circle>
@@ -63,24 +79,18 @@
           href="https://my2dgame-web.vercel.app/"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-sm btn-accent topbar-cta"
+          class="btn btn-sm btn-pastel-mint topbar-cta"
         >
-          <span>Play 2D Game</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M7 17 17 7M7 7h10v10"></path>
-          </svg>
+          <span>Play 2D Game ↗</span>
         </a>
 
         <a
           href="https://tixly.site.je/"
           target="_blank"
           rel="noopener noreferrer"
-          class="btn btn-sm btn-secondary topbar-cta"
+          class="btn btn-sm btn-pastel-sky topbar-cta"
         >
-          <span>Visit Tixly</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M7 17 17 7M7 7h10v10"></path>
-          </svg>
+          <span>Open Tixly ↗</span>
         </a>
 
         <button
@@ -99,88 +109,90 @@
 
     <!-- Mobile Drawer -->
     <div id="mobileNav" class="mobile-nav" hidden>
-      <a href="#projects">Web Hub</a>
+      <a href="#projects">Projects</a>
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
+      <div class="mobile-nav-links">
+        <a href="https://my2dgame-web.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-pastel-mint">Play 2D Game ↗</a>
+        <a href="https://tixly.site.je/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-pastel-sky">Open Tixly ↗</a>
+      </div>
     </div>
   </header>
 
   <main id="top" class="container main-shell">
-    <!-- BENTO SECTION 1: HERO & OVERVIEW -->
+    <!-- BENTO SECTION 1: HERO & PROFILE PORTRAIT -->
     <section class="bento-grid hero-bento" aria-label="Introduction">
-      <!-- Main Identity Card -->
       <article class="bento-card span-8 hero-card">
         <div class="hero-top">
-          <div class="status-pill">
-            <span class="pulse-dot"></span>
-            <span>Open to Internships &amp; Web Collaborations</span>
-          </div>
+          <span class="pill-tag pill-mint">Open to Internships &amp; Collaborations</span>
           <span class="mono-tag">Bandung, Indonesia</span>
         </div>
 
         <div class="hero-body">
           <h1 class="hero-title">
-            Hi, I'm <span class="gradient-text">Andreas Lumban Gaol</span>.
+            Hi, I'm Andreas Lumban Gaol.
           </h1>
           <p class="hero-subtitle">
-            Information Systems student, Database &amp; OOP Teaching Assistant, and builder of connected web experiences—bringing together analytical system modeling, clean code, and campus leadership.
+            Information Systems student at Universitas Kristen Maranatha and Teaching Assistant for Database Administration &amp; OOP. I build practical web projects and coordinate tech &amp; student events.
           </p>
         </div>
 
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">
-            <span>Explore Connected Webs</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M5 12h14m-7-7 7 7-7 7"></path>
-            </svg>
+            <span>View Web Projects</span>
           </a>
-          <button type="button" class="btn btn-secondary" data-preview-id="my2dgame-web">
+          <button type="button" class="btn btn-pastel-mint" data-preview-id="my2dgame-web">
             <span>Preview 2D Game</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polygon points="5 3 19 12 5 21 5 3"></polygon>
-            </svg>
           </button>
-          <button type="button" class="btn btn-secondary" data-preview-id="tixly-cinema">
+          <button type="button" class="btn btn-pastel-sky" data-preview-id="tixly-web">
             <span>Preview Tixly</span>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polygon points="5 3 19 12 5 21 5 3"></polygon>
-            </svg>
           </button>
-          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
         </div>
       </article>
 
-      <!-- Profile / Stats Stack -->
+      <!-- Profile Portrait & Stats Card -->
       <aside class="bento-card span-4 profile-card">
         <div class="profile-header">
-          <div class="avatar-badge" aria-hidden="true">
-            <span>AL</span>
-          </div>
+          <button
+            type="button"
+            id="photoPreviewTrigger"
+            class="portrait-btn"
+            aria-label="Enlarge profile photo of Andreas Lumban Gaol"
+            title="Click to enlarge photo"
+          >
+            <img
+              src="./assets/profile.jpg"
+              alt="Portrait of Andreas Lumban Gaol"
+              class="profile-photo"
+            />
+            <span class="portrait-zoom-badge" aria-hidden="true">↗</span>
+          </button>
           <div>
             <p class="card-kicker">Academic Profile</p>
-            <h2 class="profile-name">Universitas Kristen Maranatha</h2>
-            <p class="profile-sub">B.S. Information Systems · 2024–2028</p>
+            <h2 class="profile-name">Andreas Lumban Gaol</h2>
+            <p class="profile-sub">B.S. Information Systems · Maranatha</p>
+            <span class="profile-period-badge">2024 – 2028</span>
           </div>
         </div>
 
         <div class="stats-grid">
-          <div class="stat-box">
+          <div class="stat-box stat-sky">
             <span class="stat-value">3.93</span>
             <span class="stat-label">GPA / 4.00</span>
           </div>
-          <div class="stat-box">
+          <div class="stat-box stat-lavender">
             <span class="stat-value">2x</span>
             <span class="stat-label">Teaching Asst.</span>
           </div>
-          <div class="stat-box">
+          <div class="stat-box stat-peach">
             <span class="stat-value">6+</span>
-            <span class="stat-label">Leadership Roles</span>
+            <span class="stat-label">Org &amp; Event Roles</span>
           </div>
-          <div class="stat-box stat-highlight">
-            <span class="stat-value" id="connectedCount">1</span>
-            <span class="stat-label">Live Web Linked</span>
+          <div class="stat-box stat-mint">
+            <span class="stat-value" id="connectedCount">2</span>
+            <span class="stat-label">Live Web Projects</span>
           </div>
         </div>
 
@@ -208,22 +220,39 @@
       </aside>
     </section>
 
-    <!-- BENTO SECTION 2: CONNECTED WEB ECOSYSTEM HUB -->
+    <!-- BENTO SECTION 2: CONNECTED WEB PROJECTS -->
     <section id="projects" class="section-block" aria-labelledby="projects-heading">
       <div class="section-header">
         <div>
-          <span class="section-eyebrow">Connected Web Ecosystem</span>
+          <span class="section-eyebrow">Live Deployments</span>
           <h2 id="projects-heading" class="section-title">
-            Websites &amp; Interactive Projects
+            Selected Web Projects
           </h2>
           <p class="section-desc">
-            A central launcher connecting my external web deployments. Click <strong>Interactive Preview</strong> to test a site right here, or launch it directly in a new tab.
+            Direct links to my deployed web apps. Open an interactive preview right on this page or launch any site in a new tab.
           </p>
         </div>
 
-        <div class="hub-badge">
-          <span class="status-dot-live"></span>
-          <span>Modular Registry: <code>data/ecosystem.js</code></span>
+        <div class="hub-toolbar">
+          <div class="search-input-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input
+              type="search"
+              id="projectSearchInput"
+              class="search-input"
+              placeholder="Search projects..."
+              aria-label="Search connected websites"
+            />
+          </div>
+
+          <div class="filter-pills" role="group" aria-label="Filter connected websites">
+            <button type="button" class="pill-btn active" data-project-filter="all">All</button>
+            <button type="button" class="pill-btn" data-project-filter="game">2D Games</button>
+            <button type="button" class="pill-btn" data-project-filter="platform">Web Platforms</button>
+          </div>
         </div>
       </div>
 
@@ -236,15 +265,15 @@
     <section id="about" class="section-block" aria-labelledby="about-heading">
       <div class="bento-grid about-bento">
         <article class="bento-card span-5 about-summary-card">
-          <span class="section-eyebrow">About Me</span>
+          <span class="section-eyebrow">About</span>
           <h2 id="about-heading" class="card-title-lg">
-            Where Systems Thinking Meets Practical Execution
+            Background &amp; Focus
           </h2>
           <p class="body-copy">
-            I am an Information Systems undergraduate at Universitas Kristen Maranatha with a 3.93/4.00 GPA. Beyond coursework, I mentor peers as a Teaching Assistant in <strong>Database Administration</strong> and <strong>Object-Oriented Programming (Java)</strong>.
+            I am an Information Systems undergraduate at Universitas Kristen Maranatha (GPA 3.93/4.00). Alongside coursework, I mentor students as a Teaching Assistant in <strong>Database Administration</strong> and <strong>Object-Oriented Programming (Java)</strong>.
           </p>
           <p class="body-copy">
-            Outside the lab, I serve as Secretary of HMSI Maranatha and have led major campus &amp; developer community events—including <strong>Google Developer Groups Bandung 2025</strong> (Liaison Officer), <strong>SI SPORT</strong> (Chief Executive), and <strong>ACAD-CSIRT Summit</strong>.
+            Outside class, I serve as Secretary of HMSI Maranatha and have helped run campus and developer events—including <strong>Google Developer Groups Bandung 2025</strong> (Liaison Officer), <strong>SI SPORT</strong> (Chief Executive), and <strong>ACAD-CSIRT Summit</strong>.
           </p>
         </article>
 
@@ -257,24 +286,39 @@
     <!-- BENTO SECTION 4: EXPERIENCE & SKILLS -->
     <section id="experience" class="section-block" aria-labelledby="exp-heading">
       <div class="bento-grid exp-skills-bento">
-        <!-- Experience & Organizations Card -->
         <article class="bento-card span-7 experience-card">
           <div class="card-head-row">
             <div>
-              <span class="section-eyebrow">Journey</span>
+              <span class="section-eyebrow">Background</span>
               <h2 id="exp-heading" class="card-title-lg">Experience &amp; Leadership</h2>
             </div>
 
             <div class="tab-group" role="tablist" aria-label="Experience categories">
               <button class="tab-btn active" role="tab" aria-selected="true" data-exp-tab="work">
-                Work
+                Work <span class="count-badge" id="workCount">7</span>
               </button>
               <button class="tab-btn" role="tab" aria-selected="false" data-exp-tab="organization">
-                Organizations
+                Organizations <span class="count-badge" id="orgCount">6</span>
               </button>
               <button class="tab-btn" role="tab" aria-selected="false" data-exp-tab="education">
-                Education
+                Education <span class="count-badge" id="eduCount">2</span>
               </button>
+            </div>
+          </div>
+
+          <div class="exp-filter-row">
+            <div class="search-input-wrap full-width">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <path d="m21 21-4.3-4.3"></path>
+              </svg>
+              <input
+                type="search"
+                id="expSearchInput"
+                class="search-input"
+                placeholder="Filter roles, organizations, or keywords..."
+                aria-label="Filter experience entries"
+              />
             </div>
           </div>
 
@@ -283,12 +327,11 @@
           </div>
         </article>
 
-        <!-- Skills Matrix Card -->
         <article id="skills" class="bento-card span-5 skills-card">
           <div class="card-head-row stacked">
             <div>
               <span class="section-eyebrow">Capabilities</span>
-              <h2 class="card-title-lg">Skills &amp; Tooling</h2>
+              <h2 class="card-title-lg">Skills &amp; Tools</h2>
             </div>
 
             <div class="filter-pills" role="group" aria-label="Filter skills">
@@ -303,9 +346,9 @@
             <!-- Populated dynamically -->
           </div>
 
-          <div class="skills-footer-note">
-            <span class="mono-tag">Core Stack</span>
-            <p>Java · Python · SQL · HTML/CSS · BPMN · UML · ERD</p>
+          <div id="skillInspector" class="skill-inspector" aria-live="polite">
+            <span class="mono-tag">Skill Note</span>
+            <p id="skillContextText">Click any skill above to see where I applied it.</p>
           </div>
         </article>
       </div>
@@ -317,8 +360,8 @@
         <aside class="bento-card span-12 contact-links-card">
           <div class="card-head-row">
             <div>
-              <span class="section-eyebrow">Direct Channels</span>
-              <h2 id="contact-heading" class="card-title-lg" style="margin-bottom: 0;">Contact &amp; Links</h2>
+              <span class="section-eyebrow">Contact</span>
+              <h2 id="contact-heading" class="card-title-lg" style="margin-bottom: 0;">Direct Channels</h2>
             </div>
             <button type="button" id="copyEmailBtn" class="btn btn-sm btn-secondary">
               <span>Copy andreaslumb17@gmail.com</span>
@@ -360,7 +403,7 @@
               href="https://my2dgame-web.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
-              class="channel-item channel-highlight"
+              class="channel-item channel-mint"
             >
               <span class="channel-label">My 2D Game</span>
               <span class="channel-value">my2dgame-web.vercel.app ↗</span>
@@ -369,9 +412,9 @@
               href="https://tixly.site.je/"
               target="_blank"
               rel="noopener noreferrer"
-              class="channel-item channel-highlight"
+              class="channel-item channel-sky"
             >
-              <span class="channel-label">Tixly Cinema</span>
+              <span class="channel-label">Tixly</span>
               <span class="channel-value">tixly.site.je ↗</span>
             </a>
           </div>
@@ -382,8 +425,8 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© <span id="yearNow"></span> Andreas Lumban Gaol. Built as a modular portfolio &amp; web launcher.</p>
-      <p class="footer-note">Bandung, Indonesia · Information Systems</p>
+      <p>© <span id="yearNow"></span> Andreas Lumban Gaol</p>
+      <p class="footer-note">Bandung, Indonesia · Press <code>Ctrl + K</code> to jump</p>
     </div>
   </footer>
 
@@ -399,10 +442,7 @@
     <div class="modal-dialog">
       <div class="modal-header">
         <div class="modal-title-group">
-          <span class="status-pill compact">
-            <span class="pulse-dot"></span>
-            <span id="modalStatus">Live</span>
-          </span>
+          <span class="pill-tag pill-mint" id="modalStatus">Live</span>
           <div>
             <h3 id="modalTitle" class="modal-title">Project Preview</h3>
             <p id="modalUrlText" class="modal-url-text">https://my2dgame-web.vercel.app/</p>
@@ -429,7 +469,7 @@
             href="https://my2dgame-web.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-sm btn-accent"
+            class="btn btn-sm btn-primary"
           >
             <span>Open Live Site ↗</span>
           </a>
@@ -464,8 +504,8 @@
             ></iframe>
           </div>
 
-          <p class="preview-hint">
-            Tip: Click inside the preview frame to interact, or use <strong>Open Live Site ↗</strong> for full-screen gameplay. If an external host restricts embedding, the direct link above always works.
+          <p id="modalPreviewHint" class="preview-hint">
+            Click inside the frame to interact, or use <strong>Open Live Site ↗</strong> for full-screen view.
           </p>
         </div>
 
@@ -485,6 +525,61 @@
           </div>
         </aside>
       </div>
+    </div>
+  </div>
+
+  <!-- PROFILE PHOTO LIGHTBOX MODAL -->
+  <div
+    id="photoModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="photoModalTitle"
+    hidden
+  >
+    <div class="photo-modal-card">
+      <button type="button" id="closePhotoModalBtn" class="icon-btn photo-modal-close" aria-label="Close photo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+      <img
+        src="./assets/profile.jpg"
+        alt="Andreas Lumban Gaol"
+        class="photo-modal-img"
+      />
+      <div class="photo-modal-caption">
+        <h3 id="photoModalTitle">Andreas Lumban Gaol</h3>
+        <p>Bachelor of Information Systems · Universitas Kristen Maranatha</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE / QUICK LAUNCHER MODAL -->
+  <div
+    id="commandModal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="commandTitle"
+    hidden
+  >
+    <div class="command-dialog">
+      <div class="command-input-row">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input
+          type="text"
+          id="commandInput"
+          placeholder="Search projects (Tixly, 2D Game) or sections..."
+          aria-labelledby="commandTitle"
+        />
+        <span id="commandTitle" class="sr-only">Quick Search</span>
+        <kbd>ESC</kbd>
+      </div>
+      <div id="commandList" class="command-list"></div>
     </div>
   </div>
 

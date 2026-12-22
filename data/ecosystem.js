@@ -10,9 +10,10 @@ const PROFILE = {
   name: "Andreas Lumban Gaol",
   shortName: "Andreas L. Gaol",
   initials: "AL",
+  photo: "./assets/profile.jpg",
   role: "Information Systems Student & Teaching Assistant",
   tagline:
-    "Bridging database systems, OOP software fundamentals, and web projects with strong organizational leadership.",
+    "Bridging database systems, OOP software fundamentals, and interactive web projects with strong organizational leadership.",
   location: "Bandung, Indonesia",
   availability: "Open to Internships & Collaborations",
   gpa: "3.93 / 4.00",
@@ -30,49 +31,69 @@ const PROFILE = {
 
 const CONNECTED_WEBSITES = [
   {
-    id: "tixly-cinema",
-    title: "Tixly Cinema",
-    subtitle: "Cinema Ticket Booking Web Application",
-    url: "https://tixly.site.je/",
-    domain: "tixly.site.je",
-    category: "web-app",
-    categoryLabel: "Web Application",
-    status: "Live",
-    featured: true,
-    visualType: "portfolio",
-    embeddable: true,
-    accent: "cyan",
-    summary:
-      "A web-based cinema ticket booking project. Open the live application to explore Tixly.",
-    highlights: [
-      "Cinema ticket booking web application",
-      "Live website deployment",
-      "Accessible directly from the portfolio"
-    ],
-    tags: ["Cinema", "Ticket Booking", "PHP", "MySQL"]
-  },
-  {
     id: "my2dgame-web",
-    title: "My 2D Game",
+    title: "My 2D Game Web",
     subtitle: "Interactive Browser-Based 2D Game",
     url: "https://my2dgame-web.vercel.app/",
     domain: "my2dgame-web.vercel.app",
-    category: "web-game",
-    categoryLabel: "Interactive Web Game",
+    category: "game",
+    categoryLabel: "Interactive 2D Game",
     status: "Live",
-    featured: false,
+    featured: true,
     visualType: "game",
     embeddable: true,
     accent: "emerald",
     summary:
-      "A browser-based 2D game hosted on Vercel. Open the live game directly from the portfolio.",
+      "A deployed 2D web game hosted on Vercel. Built for instant browser play with responsive controls and interactive canvas rendering—launch it directly or preview it right inside this portfolio.",
     highlights: [
-      "Browser-based 2D gameplay",
-      "Hosted on Vercel",
-      "Direct access from the portfolio"
+      "Instant browser-based 2D gameplay with zero installation required",
+      "Hosted and continuously deployed via Vercel edge network",
+      "Connected to the portfolio via live interactive modal preview & direct launch"
     ],
-    tags: ["2D Game", "JavaScript", "Vercel"]
+    tags: ["2D Game", "Web App", "HTML/CSS/JS", "Vercel"]
+  },
+  {
+    id: "tixly-web",
+    title: "Tixly",
+    subtitle: "Interactive Event & Ticketing Web Platform",
+    url: "https://tixly.site.je/",
+    domain: "tixly.site.je",
+    category: "platform",
+    categoryLabel: "Interactive Web Platform",
+    status: "Live",
+    featured: true,
+    visualType: "ticket",
+    embeddable: true,
+    embedNote:
+      "External host security checks may block embedded frames. If the preview frame stays blank, use Open Live Site ↗ to launch Tixly directly.",
+    accent: "cyan",
+    summary:
+      "A dynamic, interactive event and ticketing web experience deployed at tixly.site.je. Built around snappy event browsing, interactive UI feedback, and seamless user flows—connected directly to this portfolio hub.",
+    highlights: [
+      "Interactive event discovery and ticketing interface",
+      "Responsive layout with fast state transitions and tactile controls",
+      "Paired alongside My 2D Game Web in the featured Bento showcase"
+    ],
+    tags: ["Ticketing UI", "Interactive Web", "Web Platform", "Live Site"]
   }
+  // To connect another website later, copy the template below and fill in your URL:
+  // {
+  //   id: "my-next-web",
+  //   title: "Project Title",
+  //   subtitle: "Short tagline",
+  //   url: "https://your-project.vercel.app/",
+  //   domain: "your-project.vercel.app",
+  //   category: "platform",
+  //   categoryLabel: "Web Application",
+  //   status: "Live",
+  //   featured: false,
+  //   visualType: "ticket",
+  //   embeddable: true,
+  //   accent: "cyan",
+  //   summary: "Brief description of what the web app does.",
+  //   highlights: ["Key feature 1", "Key feature 2"],
+  //   tags: ["HTML", "CSS", "JavaScript"]
+  // }
 ];
 
 const CORE_FOCUS_AREAS = [
@@ -273,31 +294,31 @@ const EXPERIENCE_DATA = {
 };
 
 const SKILLS = [
-  { name: "Java", category: "tech" },
-  { name: "Python", category: "tech" },
-  { name: "SQL", category: "tech" },
-  { name: "HTML5", category: "tech" },
-  { name: "CSS3", category: "tech" },
-  { name: "Database Design", category: "tech" },
-  { name: "ERD", category: "tech" },
-  { name: "BPMN", category: "tech" },
-  { name: "UML", category: "tech" },
-  { name: "Use Case Diagram", category: "tech" },
-  { name: "Microsoft Excel", category: "tools" },
-  { name: "Microsoft Word", category: "tools" },
-  { name: "Microsoft PowerPoint", category: "tools" },
-  { name: "Canva", category: "tools" },
-  { name: "CapCut", category: "tools" },
-  { name: "Leadership", category: "soft" },
-  { name: "Communication", category: "soft" },
-  { name: "Project Coordination", category: "soft" },
-  { name: "Teamwork", category: "soft" },
-  { name: "Problem-Solving", category: "soft" },
-  { name: "Critical Thinking", category: "soft" },
-  { name: "Time Management", category: "soft" },
-  { name: "Attention to Detail", category: "soft" },
-  { name: "Adaptability", category: "soft" },
-  { name: "Multitasking", category: "soft" }
+  { name: "Java", category: "tech", context: "Applied & taught as Object-Oriented Programming Teaching Assistant at Maranatha." },
+  { name: "Python", category: "tech", context: "Used for scripting, problem-solving, and academic programming projects." },
+  { name: "SQL", category: "tech", context: "Core query & manipulation skill taught during Database Administration practical sessions." },
+  { name: "HTML5", category: "tech", context: "Semantic structure behind this portfolio hub and connected web interfaces." },
+  { name: "CSS3", category: "tech", context: "Responsive Bento Grids, glassmorphism, animations, and theme systems." },
+  { name: "Database Design", category: "tech", context: "Schema normalization, relational constraints, and lab mentoring." },
+  { name: "ERD", category: "tech", context: "Entity Relationship Diagrams for translating requirements into database schemas." },
+  { name: "BPMN", category: "tech", context: "Business Process Modeling Notation for mapping organizational workflows." },
+  { name: "UML", category: "tech", context: "Class, sequence, and behavioral modeling for OOP and Information Systems." },
+  { name: "Use Case Diagram", category: "tech", context: "Functional requirement scoping and actor-system interaction mapping." },
+  { name: "Microsoft Excel", category: "tools", context: "Event budgeting, sponsor inventory tracking, and data organization." },
+  { name: "Microsoft Word", category: "tools", context: "Official proposals, MoUs, and HMSI organizational correspondence." },
+  { name: "Microsoft PowerPoint", category: "tools", context: "Teaching materials, event pitch decks, and academic presentations." },
+  { name: "Canva", category: "tools", context: "Visual assets for campus events, social media campaigns, and booths." },
+  { name: "CapCut", category: "tools", context: "Short-form video editing for Brand Ambassador and event promotion." },
+  { name: "Leadership", category: "soft", context: "Chief Executive of SI SPORT & Student Affairs Coordinator at HMSI." },
+  { name: "Communication", category: "soft", context: "Speaker Liaison Officer for GDG Bandung 2025 and Teaching Assistant." },
+  { name: "Project Coordination", category: "soft", context: "Cross-division event execution across ACAD-CSIRT, KONEKSI, and Nava Sajiva." },
+  { name: "Teamwork", category: "soft", context: "Collaborative committee workflows across student & tech organizations." },
+  { name: "Problem-Solving", category: "soft", context: "Debugging code/SQL issues in lab sessions and resolving live event logistics." },
+  { name: "Critical Thinking", category: "soft", context: "System analysis, grading evaluations, and process improvement." },
+  { name: "Time Management", category: "soft", context: "Balancing 3.93 GPA, dual TA duties, and active HMSI leadership." },
+  { name: "Attention to Detail", category: "soft", context: "Administrative minutes, financial accountability reports, and code reviews." },
+  { name: "Adaptability", category: "soft", context: "Fast-paced transitions across tech events, teaching, and retail roles." },
+  { name: "Multitasking", category: "soft", context: "Managing simultaneous academic, administrative, and event deliverables." }
 ];
 
 window.PORTFOLIO_DATA = {
